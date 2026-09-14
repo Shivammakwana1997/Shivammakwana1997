@@ -15,12 +15,12 @@
 | Field | Details |
 |---|---|
 | 🧑 Name | Shivam Makwana |
-| 🎯 Goal | Breaking into **Data Science / AI Engineering** 🚀 |
+| 🎯 Goal | Breaking into **Data / AI ** 🚀 |
 | 📍 Location | Ahmedabad, Gujarat, India |
 | 📧 Email | makwanashivam18@gmail.com |
 
 - 🌱 Learning **Machine Learning, GenAI & Agentic AI Systems**
-- 🤖 Dream: **From Automation Engineer → Data Scientist / AI Engineer**
+- 🤖 Dream: **From Automation Engineer → Data / AI E**
 - 💡 Belief: *"Anyone from any background can enter Data & AI with the right skills and consistency"*
 - 💬 Languages: **Hindi | Gujarati | English**
 - ⚡ Fun fact: *"Data is the new oil — I am learning to refine it."*

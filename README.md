@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Shivam Makwana!
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=21A359&center=true&vCenter=true&width=650&lines=Data+Science+%7C+AI+Engineering+%F0%9F%9A%80;Machine+Learning+%7C+GenAI+%7C+LangChain;From+Automation+%E2%86%92+Data+%26+AI+Engineer)](https://github.com/Shivammakwana1997)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=21A359&center=true&vCenter=true&width=650&lines=Data++%7C+AI+%F0%9F%9A%80;+From+Automation+%E2%86%92+Data+%26+AI)](https://github.com/Shivammakwana1997)
 
 </div>
 

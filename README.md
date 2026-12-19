@@ -1,3 +1,5 @@
+<p align="center"><img src="profile-red-pixels.svg" alt="Shivam Makwana" /></p>
+
 <div align="center">
 
 # 👋 Hey, I'm Shivam Makwana!
